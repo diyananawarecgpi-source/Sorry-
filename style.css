@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+
+    background:
+        radial-gradient(circle at 15% 20%, #ffffff 0%, transparent 30%),
+        radial-gradient(circle at 85% 80%, #e5c9ff 0%, transparent 35%),
+        linear-gradient(135deg, #dcd0ff, #fce1ef, #ffeaf5);
+
+    background-attachment: fixed;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255,255,255,0.9);
+    padding: 35px 22px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(255, 80, 140, 0.2);
+    position: relative;
+    z-index: 2;
+    border: 2px solid white;
+}
+
+.teddy {
+    font-size: 85px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    color: #ff4f87;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+h2 {
+    color: #d6336c;
+    margin-bottom: 22px;
+}
+
+.letter {
+    background: #fff0f5;
+    border: 2px dashed #ff91b5;
+    border-radius: 20px;
+    padding: 20px 12px;
+    line-height: 1.8;
+    color: #a83260;
+    font-size: 16px;
+}
+
+.message {
+    font-weight: bold;
+    margin: 15px 0;
+    color: #e84379;
+}
+
+h3 {
+    color: #d6336c;
+    margin: 25px 0 18px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 65px;
+    position: relative;
+}
+
+button {
+    border: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background: #ff4f87;
+    color: white;
+    box-shadow: 0 5px 15px #ffb0c9;
+}
+
+#yesBtn:hover {
+    transform: scale(1.1);
+}
+
+#noBtn {
+    background: #eeeeee;
+    color: #555;
+}
+
+#result {
+    color: #e84379;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+footer {
+    color: #e84379;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: float 5s linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 400px) {
+    .container {
+        padding: 28px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+
+#musicBtn {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background: #ff4f87;
+    color: white;
+    padding: 12px 18px;
+    z-index: 10;
+}
